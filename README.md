@@ -1,18 +1,18 @@
-Loan Default Risk Analysis
+# *LOAN DEFAULT RISK ANALYSIS*
 
-Project Overview
+## Project Overview
 
 The Loan Default Risk Analysis project focuses on analysing historical loan application and borrower data to identify patterns and factors associated with loan defaults.
 
 The project uses PostgreSQL for data analysis and Power BI for interactive dashboard development. It explores borrower characteristics, loan attributes, repayment behaviour, and default patterns to identify borrower segments that may require closer risk monitoring.
 
-Problem Statement
+## Problem Statement
 
 Loan defaults can affect the performance and risk exposure of a lending portfolio. Understanding the borrower and loan characteristics associated with higher default rates can help financial institutions identify areas that require closer monitoring.
 
 This project analyses historical loan application and borrower data to identify patterns associated with loan defaults and generate meaningful insights that can support better-informed lending and credit-risk decisions.
 
-Project Objectives
+## Project Objectives
 
 - Analyse overall loan portfolio performance and default rates.
 - Identify borrower characteristics associated with higher default rates.
@@ -21,7 +21,7 @@ Project Objectives
 - Compare repayment patterns between single-loan and repeat borrowers.
 - Present key findings through an interactive Power BI dashboard.
 
-Tools & Technologies
+## Tools & Technologies
 
 - SQL (PostgreSQL): Data validation, querying, and analysis.
 - pgAdmin 4: SQL query execution and database management.
@@ -44,7 +44,7 @@ The project uses two datasets connected through the "Borrower ID" column.
 - 11 columns
 - Contains age, state, education, employment status, years employed, annual income, credit score, home ownership, dependents, and existing monthly debt.
 
-Methodology
+## Methodology
 
 1. Data Understanding
 
@@ -121,7 +121,7 @@ The analysis covered 22 business questions across four major areas.
 - Default-rate comparison between borrower groups.
 - Repayment consistency among repeat borrowers.
 
-Key Insights
+## Key Insights
 
 1. Overall Portfolio Performance
 
@@ -162,7 +162,7 @@ Key Insights
 
 Quarterly analysis is based on loan application dates, not actual default dates.
 
-Business Recommendations
+## Business Recommendations
 
 - Monitor borrowers with lower credit scores and higher DTI ratios.
 - Review employment duration as one of the indicators in borrower risk assessment.
@@ -174,7 +174,7 @@ Business Recommendations
 
 These findings are descriptive and do not establish causation.
 
-Dashboard and Outputs
+## Dashboard and Outputs
 
 The Power BI dashboard is organised into three analytical pages.
 
@@ -190,7 +190,7 @@ Examines default patterns across borrower demographics, credit scores, DTI ratio
 
 Analyses loan purpose, interest rates, repayment terms, state-wise default patterns, and single versus repeat borrower behaviour.
 
-Dashboard Screenshots
+## Dashboard Screenshots
 
 1. Portfolio Overview
 
@@ -210,7 +210,7 @@ Dashboard Screenshots
 
 "Loan Characteristics Analysis" (./Dashboard%20Screenshots/loan-characteristics-analysis.png)
 
-Dataset Limitations
+## Dataset Limitations
 
 - The analysis is based on 601 loan records and 500 borrower profiles.
 - Some borrower and loan segments have relatively small sample sizes.
@@ -219,7 +219,7 @@ Dataset Limitations
 - Quarterly analysis is based on application dates rather than actual default dates.
 - The project focuses on SQL-based descriptive analysis and does not include a machine learning prediction model.
 
-How to Run This Project
+## How to Run This Project
 
 1. Download both CSV datasets from the repository.
 2. Open PostgreSQL using pgAdmin 4.
@@ -229,7 +229,7 @@ How to Run This Project
 6. Execute the SQL queries to reproduce the analysis.
 7. Open the Power BI dashboard file to explore the three analytical pages.
 
-Project Structure
+## Project Structure
 
 loan-default-risk-analysis/
 │
@@ -245,7 +245,7 @@ loan-default-risk-analysis/
 ├── Power BI dashboard.md
 └── README.md
 
-Results and Conclusion
+## Results and Conclusion
 
 The analysis identified an overall observed loan default rate of 24.29% across 601 loan records and highlighted borrower and loan segments with comparatively higher default rates.
 
@@ -255,7 +255,7 @@ The Power BI dashboard provides an interactive way to explore these findings and
 
 Overall, this project demonstrates an end-to-end data analysis workflow, from understanding a business problem and validating data to performing SQL analysis, interpreting findings, and presenting actionable recommendations.
 
-Future Work
+## Future Work
 
 - Include larger datasets to improve the reliability of segment-level analysis.
 - Incorporate confirmed default dates and loan maturity information.
@@ -263,7 +263,7 @@ Future Work
 - Explore predictive modelling in a separate future phase.
 - Extend the dashboard with additional risk-monitoring metrics when more relevant data becomes available.
 
-Project Files
+## Project Files
 
 1. Datasets
 
