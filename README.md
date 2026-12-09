@@ -191,23 +191,19 @@ These findings are descriptive and do not establish causation.
 
 ## Dashboard Screenshots
 
-1. Portfolio Overview
+## **Dashboard Screenshots**
 
-"View Portfolio Overview Screenshot" (./Dashboard%20Screenshots/loan-dashboard-overview.png)
+### **1. Portfolio Overview**
 
-"Portfolio Overview" (./Dashboard%20Screenshots/loan-dashboard-overview.png)
+![Portfolio Overview](https://raw.githubusercontent.com/farhakounen/loan-default-risk-analysis/main/Dashboard%20Screenshots/loan-dashboard-overview.png)
 
-2. Borrower Risk Analysis
+### **2. Borrower Risk Analysis**
 
-"View Borrower Risk Analysis Screenshot" (./Dashboard%20Screenshots/borrower-risk-analysis.png)
+![Borrower Risk Analysis](https://raw.githubusercontent.com/farhakounen/loan-default-risk-analysis/main/Dashboard%20Screenshots/borrower-risk-analysis.png)
 
-"Borrower Risk Analysis" (./Dashboard%20Screenshots/borrower-risk-analysis.png)
+### **3. Loan Characteristics Analysis**
 
-3. Loan Characteristics & Borrower Behaviour
-
-"View Loan Characteristics Screenshot" (./Dashboard%20Screenshots/loan-characteristics-analysis.png)
-
-"Loan Characteristics Analysis" (./Dashboard%20Screenshots/loan-characteristics-analysis.png)
+![Loan Characteristics Analysis](https://raw.githubusercontent.com/farhakounen/loan-default-risk-analysis/main/Dashboard%20Screenshots/loan-characteristics-analysis.png)
 
 ## Dataset Limitations
 
