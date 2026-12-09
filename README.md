@@ -277,12 +277,11 @@ Project Files
 - "Power BI Dashboard (.pbix)" (https://github.com/farhakounen/loan-default-risk-analysis/blob/main/LOAN%20DEFAULT%20RISK%20ANALYSIS.pbix)
 - "Power BI Dashboard Documentation" (https://github.com/farhakounen/loan-default-risk-analysis/blob/main/Power%20BI%20dashboard.md)
 
-Author
 
+## Author and Contact
 Farha Kounen
-
 Aspiring Data Analyst
 
-Skills: SQL | Power BI
+- GitHub: "farhakounen" (https://github.com/farhakounen)
+- LinkedIn: linkedin:www.linkedin.com/in/farha-kounen-9a1711420
 
-"GitHub Profile" (https://github.com/farhakounen)
