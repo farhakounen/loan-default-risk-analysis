@@ -176,19 +176,18 @@ These findings are descriptive and do not establish causation.
 
 ## Dashboard and Outputs
 
-The Power BI dashboard is organised into three analytical pages.
 
 1. Portfolio Overview
 
-Presents overall loan portfolio performance, key metrics, loan status distribution, and quarterly default-rate trends.
+"Portfolio Overview" (https://github.com/farhakounen/loan-default-risk-analysis/blob/main/Dashboard%20Screenshots/loan-dashboard-overview.png?raw=true)
 
 2. Borrower Risk Analysis
 
-Examines default patterns across borrower demographics, credit scores, DTI ratios, income groups, and employment characteristics.
+"Borrower Risk Analysis" (https://github.com/farhakounen/loan-default-risk-analysis/blob/main/Dashboard%20Screenshots/borrower-risk-analysis.png?raw=true)
 
-3. Loan Characteristics & Borrower Behaviour
+3. Loan Characteristics Analysis
 
-Analyses loan purpose, interest rates, repayment terms, state-wise default patterns, and single versus repeat borrower behaviour.
+"Loan Characteristics Analysis" (https://github.com/farhakounen/loan-default-risk-analysis/blob/main/Dashboard%20Screenshots/loan-characteristics-analysis.png?raw=true)
 
 ## Dashboard Screenshots
 
@@ -265,26 +264,22 @@ Overall, this project demonstrates an end-to-end data analysis workflow, from un
 
 ## Project Files
 
+
+Project Files
+
 1. Datasets
 
-- "Loan Applications Dataset" (./loan_applications.csv)
-- "Borrower Profiles Dataset" (./borrower_profiles.csv)
+- "Loan Applications Dataset" (https://github.com/farhakounen/loan-default-risk-analysis/blob/main/loan_applications.csv)
+- "Borrower Profiles Dataset" (https://github.com/farhakounen/loan-default-risk-analysis/blob/main/borrower_profiles.csv)
 
 2. SQL Analysis
 
-- "Final Loan SQL Queries" (./final%20loan.sql)
+- "Final Loan SQL Queries" (https://github.com/farhakounen/loan-default-risk-analysis/blob/main/final%20loan.sql)
 
 3. Power BI Dashboard
 
-- "Power BI Dashboard (.pbix)" (./LOAN%20DEFAUALT%20RISK%20ANALYSIS.pbix)
-- "Power BI Dashboard Documentation" (./Power%20BI%20dashboard.md)
-
-4. Dashboard Screenshots
-
-- "Portfolio Overview" (./Dashboard%20Screenshots/loan-dashboard-overview.png)
-- "Borrower Risk Analysis" (./Dashboard%20Screenshots/borrower-risk-analysis.png)
-- "Loan Characteristics Analysis" (./Dashboard%20Screenshots/loan-characteristics-analysis.png)
-- "Dashboard Screenshots Folder" (./Dashboard%20Screenshots/)
+- "Power BI Dashboard (.pbix)" (https://github.com/farhakounen/loan-default-risk-analysis/blob/main/LOAN%20DEFAULT%20RISK%20ANALYSIS.pbix)
+- "Power BI Dashboard Documentation" (https://github.com/farhakounen/loan-default-risk-analysis/blob/main/Power%20BI%20dashboard.md)
 
 Author
 
